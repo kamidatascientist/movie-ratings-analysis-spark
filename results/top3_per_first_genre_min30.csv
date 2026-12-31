@@ -1,0 +1,39 @@
+first_genre,movieId,title,n_ratings,avg_rating,rank_in_genre
+Action,2959,Fight Club (1999),218,4.2729,1
+Action,58559,"Dark Knight, The (2008)",149,4.2383,2
+Action,1197,"Princess Bride, The (1987)",142,4.2324,3
+Adventure,1204,Lawrence of Arabia (1962),45,4.3,1
+Adventure,1136,Monty Python and the Holy Grail (1975),136,4.1618,2
+Adventure,5618,Spirited Away (Sen to Chihiro no kamikakushi) (2001),87,4.1552,3
+Animation,1148,Wallace & Gromit: The Wrong Trousers (1993),56,4.0357,1
+Animation,5971,My Neighbor Totoro (Tonari no Totoro) (1988),37,3.9595,2
+Animation,745,Wallace & Gromit: A Close Shave (1995),48,3.8958,3
+Children,953,It's a Wonderful Life (1946),58,4.0345,1
+Children,2804,"Christmas Story, A (1983)",55,3.9727,2
+Children,1028,Mary Poppins (1964),71,3.8873,3
+Comedy,750,Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb (1964),97,4.268,1
+Comedy,296,Pulp Fiction (1994),307,4.1971,2
+Comedy,4973,"Amelie (Fabuleux destin d'Amélie Poulain, Le) (2001)",120,4.1833,3
+Crime,318,"Shawshank Redemption, The (1994)",317,4.429,1
+Crime,858,"Godfather, The (1972)",192,4.2891,2
+Crime,1221,"Godfather: Part II, The (1974)",129,4.2597,3
+Documentary,2064,Roger & Me (1989),31,3.8387,1
+Documentary,5669,Bowling for Columbine (2002),58,3.7759,2
+Documentary,8622,Fahrenheit 9/11 (2004),37,3.4865,3
+Drama,1276,Cool Hand Luke (1967),57,4.2719,1
+Drama,912,Casablanca (1942),100,4.24,2
+Drama,527,Schindler's List (1993),220,4.225,3
+Fantasy,1199,Brazil (1985),59,4.178,1
+Fantasy,3081,Sleepy Hollow (1999),62,3.4758,2
+Film-Noir,913,"Maltese Falcon, The (1941)",44,4.1705,1
+Horror,1258,"Shining, The (1980)",109,4.0826,1
+Horror,1214,Alien (1979),146,3.9692,2
+Horror,1997,"Exorcist, The (1973)",53,3.8019,3
+Musical,1035,"Sound of Music, The (1965)",64,3.9375,1
+Mystery,904,Rear Window (1954),84,4.2619,1
+Mystery,4226,Memento (2000),159,4.1226,2
+Mystery,27773,Old Boy (2003),39,4.0897,3
+Sci-Fi,109487,Interstellar (2014),73,3.9932,1
+Sci-Fi,84152,Limitless (2011),30,3.95,2
+Thriller,457,"Fugitive, The (1993)",190,3.9921,1
+Thriller,5266,Panic Room (2002),37,3.0,2

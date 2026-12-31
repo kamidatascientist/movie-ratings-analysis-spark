@@ -1,0 +1,10 @@
+strictness,activity,n_users,n_ratings,mean_of_user_avgs
+Balanced (3.0 < avg < 4.0),Light (<50 ratings),130,4057,3.5843
+Balanced (3.0 < avg < 4.0),Power user (150+),128,55968,3.554
+Balanced (3.0 < avg < 4.0),Regular (50-149),147,13102,3.5737
+Generous (avg >= 4.0),Light (<50 ratings),73,2379,4.2481
+Generous (avg >= 4.0),Power user (150+),30,7751,4.1677
+Generous (avg >= 4.0),Regular (50-149),50,4028,4.2202
+Strict (avg <= 3.0),Light (<50 ratings),22,588,2.6731
+Strict (avg <= 3.0),Power user (150+),18,11875,2.6016
+Strict (avg <= 3.0),Regular (50-149),12,1088,2.743

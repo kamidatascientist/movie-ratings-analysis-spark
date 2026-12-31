@@ -1,0 +1,110 @@
+[
+  {
+    "check": "ratings_row_count",
+    "result": 100836,
+    "detail": "rows in ratings.csv",
+    "passed": true
+  },
+  {
+    "check": "movies_row_count",
+    "result": 9742,
+    "detail": "rows in movies.csv",
+    "passed": true
+  },
+  {
+    "check": "ratings_nulls_userId",
+    "result": 0,
+    "detail": "null values in ratings.userId",
+    "passed": true
+  },
+  {
+    "check": "ratings_nulls_movieId",
+    "result": 0,
+    "detail": "null values in ratings.movieId",
+    "passed": true
+  },
+  {
+    "check": "ratings_nulls_rating",
+    "result": 0,
+    "detail": "null values in ratings.rating",
+    "passed": true
+  },
+  {
+    "check": "ratings_nulls_timestamp",
+    "result": 0,
+    "detail": "null values in ratings.timestamp",
+    "passed": true
+  },
+  {
+    "check": "movies_nulls_movieId",
+    "result": 0,
+    "detail": "null/blank values in movies.movieId",
+    "passed": true
+  },
+  {
+    "check": "movies_nulls_title",
+    "result": 0,
+    "detail": "null/blank values in movies.title",
+    "passed": true
+  },
+  {
+    "check": "movies_nulls_genres",
+    "result": 0,
+    "detail": "null/blank values in movies.genres",
+    "passed": true
+  },
+  {
+    "check": "duplicate_user_movie_pairs",
+    "result": 0,
+    "detail": "same user rating the same movie more than once",
+    "passed": true
+  },
+  {
+    "check": "duplicate_movie_ids",
+    "result": 0,
+    "detail": "repeated movieId in movies.csv",
+    "passed": true
+  },
+  {
+    "check": "ratings_outside_0.5_to_5",
+    "result": 0,
+    "detail": "MovieLens scale is 0.5-5.0 stars",
+    "passed": true
+  },
+  {
+    "check": "ratings_not_on_half_star_step",
+    "result": 0,
+    "detail": "ratings should be in 0.5 steps",
+    "passed": true
+  },
+  {
+    "check": "ratings_with_unknown_movie",
+    "result": 0,
+    "detail": "ratings whose movieId is missing from movies.csv",
+    "passed": true
+  },
+  {
+    "check": "movies_with_no_ratings",
+    "result": 18,
+    "detail": "catalogue movies nobody rated (reported, not a failure)",
+    "passed": true
+  },
+  {
+    "check": "movies_with_no_genres_listed",
+    "result": 34,
+    "detail": "kept as its own category, excluded from genre rankings",
+    "passed": true
+  },
+  {
+    "check": "timestamp_range_epoch_seconds",
+    "result": "828124615 to 1537799250",
+    "detail": "converted to UTC dates in the analysis",
+    "passed": true
+  },
+  {
+    "check": "distinct_users",
+    "result": 610,
+    "detail": "distinct userId values",
+    "passed": true
+  }
+]

@@ -1,0 +1,6 @@
+count_bin,n_users,mean_user_avg,stddev_of_user_avgs
+20-29 ratings,109,3.62,0.5778
+30-49 ratings,116,3.7957,0.4589
+50-99 ratings,137,3.714,0.4298
+100-199 ratings,114,3.622,0.4588
+200+ ratings,134,3.5395,0.4479

@@ -1,0 +1,11 @@
+movieId,title,genres,release_year,n_ratings,avg_rating,stddev_rating,min_rating,max_rating,weighted_rating
+78836,Enter the Void (2009),Drama,2009,2,5.0,0.0,5.0,5.0,3.5592
+6442,Belle époque (1992),Comedy|Romance,1992,2,5.0,0.0,5.0,5.0,3.5592
+3473,Jonah Who Will Be 25 in the Year 2000 (Jonas qui aura 25 ans en l'an 2000) (1976),Comedy,1976,2,5.0,0.0,5.0,5.0,3.5592
+1151,Lesson Faust (1994),Animation|Comedy|Drama|Fantasy,1994,2,5.0,0.0,5.0,5.0,3.5592
+53,Lamerica (1994),Adventure|Drama,1994,2,5.0,0.0,5.0,5.0,3.5592
+99,Heidi Fleiss: Hollywood Madam (1995),Documentary,1995,2,5.0,0.0,5.0,5.0,3.5592
+6818,Come and See (Idi i smotri) (1985),Drama|War,1985,2,5.0,0.0,5.0,5.0,3.5592
+4788,Moscow Does Not Believe in Tears (Moskva slezam ne verit) (1979),Drama|Romance,1979,1,5.0,,5.0,5.0,3.531
+95843,Goodbye Charlie (1964),Comedy|Fantasy|Romance,1964,1,5.0,,5.0,5.0,3.531
+179133,Loving Vincent (2017),Animation|Crime|Drama,2017,1,5.0,,5.0,5.0,3.531

@@ -1,0 +1,21 @@
+movieId,title,genres,release_year,n_ratings,avg_rating,stddev_rating,min_rating,max_rating,weighted_rating
+356,Forrest Gump (1994),Comedy|Drama|Romance|War,1994,329,4.1641,0.8312,0.5,5.0,4.0767
+318,"Shawshank Redemption, The (1994)",Crime|Drama,1994,317,4.429,0.713,1.0,5.0,4.3027
+296,Pulp Fiction (1994),Comedy|Crime|Drama|Thriller,1994,307,4.1971,0.952,0.5,5.0,4.0997
+593,"Silence of the Lambs, The (1991)",Crime|Horror|Thriller,1991,279,4.1613,0.854,0.5,5.0,4.061
+2571,"Matrix, The (1999)",Action|Sci-Fi|Thriller,1999,278,4.1924,0.9752,0.5,5.0,4.0871
+260,Star Wars: Episode IV - A New Hope (1977),Action|Adventure|Sci-Fi,1977,251,4.2311,0.872,0.5,5.0,4.1099
+480,Jurassic Park (1993),Action|Adventure|Sci-Fi|Thriller,1993,238,3.75,0.8553,0.5,5.0,3.7069
+110,Braveheart (1995),Action|Drama|War,1995,237,4.0316,0.9677,0.5,5.0,3.9393
+589,Terminator 2: Judgment Day (1991),Action|Sci-Fi,1991,224,3.971,0.9268,0.5,5.0,3.8853
+527,Schindler's List (1993),Drama|War,1993,220,4.225,0.976,0.5,5.0,4.091
+2959,Fight Club (1999),Action|Crime|Drama|Thriller,1999,218,4.2729,0.8614,0.5,5.0,4.129
+1,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy,1995,215,3.9209,0.8349,0.5,5.0,3.8418
+1196,Star Wars: Episode V - The Empire Strikes Back (1980),Action|Adventure|Sci-Fi,1980,211,4.2156,0.8422,0.5,5.0,4.0788
+2858,American Beauty (1999),Drama|Romance,1999,204,4.0564,0.9703,0.5,5.0,3.9472
+50,"Usual Suspects, The (1995)",Crime|Mystery|Thriller,1995,204,4.2377,0.8009,1.0,5.0,4.0928
+47,Seven (a.k.a. Se7en) (1995),Mystery|Thriller,1995,203,3.9754,0.9224,0.5,5.0,3.8818
+780,Independence Day (a.k.a. ID4) (1996),Action|Adventure|Sci-Fi|Thriller,1996,202,3.4455,0.996,0.5,5.0,3.4566
+150,Apollo 13 (1995),Adventure|Drama|IMAX,1995,201,3.8458,0.8767,1.0,5.0,3.7772
+1198,Raiders of the Lost Ark (Indiana Jones and the Raiders of the Lost Ark) (1981),Action|Adventure,1981,200,4.2075,0.7946,0.5,5.0,4.0663
+4993,"Lord of the Rings: The Fellowship of the Ring, The (2001)",Adventure|Fantasy,2001,198,4.1061,0.9351,0.5,5.0,3.9842

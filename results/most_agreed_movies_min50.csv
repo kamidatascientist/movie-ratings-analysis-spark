@@ -1,0 +1,11 @@
+movieId,title,genres,n_ratings,avg_rating,stddev_rating,pct_low_2_or_less,pct_high_4_5_plus,polarisation_pct
+7143,"Last Samurai, The (2003)",Action|Adventure|Drama|War,62,3.9032,0.5926,1.61,27.42,29.03
+1276,Cool Hand Luke (1967),Drama,57,4.2719,0.6201,0.0,45.61,45.61
+2291,Edward Scissorhands (1990),Drama|Fantasy|Romance,80,3.7,0.6345,2.5,10.0,12.5
+2329,American History X (1998),Crime|Drama,129,4.2171,0.643,0.0,48.84,48.84
+2692,Run Lola Run (Lola rennt) (1998),Action|Crime,75,4.0,0.6524,1.33,29.33,30.66
+81845,"King's Speech, The (2010)",Drama,58,4.0431,0.6641,0.0,34.48,34.48
+440,Dave (1993),Comedy|Romance,76,3.5461,0.6692,2.63,6.58,9.21
+2947,Goldfinger (1964),Action|Adventure|Thriller,53,3.8396,0.6706,1.89,20.75,22.64
+2105,Tron (1982),Action|Adventure|Sci-Fi,50,3.34,0.6809,8.0,6.0,14.0
+1213,Goodfellas (1990),Crime|Drama,126,4.25,0.6834,1.59,48.41,50.0

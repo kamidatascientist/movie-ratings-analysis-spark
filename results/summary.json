@@ -1,0 +1,10 @@
+{
+  "n_ratings": 100836,
+  "n_users": 610,
+  "n_movies_rated": 9724,
+  "global_avg_rating": 3.5016,
+  "global_stddev": 1.0425,
+  "first_rating_utc": "1996-03-29 18:36:55",
+  "last_rating_utc": "2018-09-24 14:27:30",
+  "n_movies_catalogue": 9742
+}

@@ -1,0 +1,21 @@
+movieId,title,genres,release_year,n_ratings,avg_rating,stddev_rating,min_rating,max_rating,weighted_rating
+318,"Shawshank Redemption, The (1994)",Crime|Drama,1994,317,4.429,0.713,1.0,5.0,4.3027
+2959,Fight Club (1999),Action|Crime|Drama|Thriller,1999,218,4.2729,0.8614,0.5,5.0,4.129
+858,"Godfather, The (1972)",Crime|Drama,1972,192,4.2891,0.9043,1.0,5.0,4.1264
+260,Star Wars: Episode IV - A New Hope (1977),Action|Adventure|Sci-Fi,1977,251,4.2311,0.872,0.5,5.0,4.1099
+296,Pulp Fiction (1994),Comedy|Crime|Drama|Thriller,1994,307,4.1971,0.952,0.5,5.0,4.0997
+50,"Usual Suspects, The (1995)",Crime|Mystery|Thriller,1995,204,4.2377,0.8009,1.0,5.0,4.0928
+527,Schindler's List (1993),Drama|War,1993,220,4.225,0.976,0.5,5.0,4.091
+2571,"Matrix, The (1999)",Action|Sci-Fi|Thriller,1999,278,4.1924,0.9752,0.5,5.0,4.0871
+1196,Star Wars: Episode V - The Empire Strikes Back (1980),Action|Adventure|Sci-Fi,1980,211,4.2156,0.8422,0.5,5.0,4.0788
+356,Forrest Gump (1994),Comedy|Drama|Romance|War,1994,329,4.1641,0.8312,0.5,5.0,4.0767
+1198,Raiders of the Lost Ark (Indiana Jones and the Raiders of the Lost Ark) (1981),Action|Adventure,1981,200,4.2075,0.7946,0.5,5.0,4.0663
+593,"Silence of the Lambs, The (1991)",Crime|Horror|Thriller,1991,279,4.1613,0.854,0.5,5.0,4.061
+58559,"Dark Knight, The (2008)",Action|Crime|Drama|IMAX,2008,149,4.2383,0.725,2.0,5.0,4.0532
+1221,"Godfather: Part II, The (1974)",Crime|Drama,1974,129,4.2597,0.8031,1.0,5.0,4.0479
+1197,"Princess Bride, The (1987)",Action|Adventure|Comedy|Fantasy|Romance,1987,142,4.2324,0.8136,1.5,5.0,4.0421
+1213,Goodfellas (1990),Crime|Drama,1990,126,4.25,0.6834,2.0,5.0,4.0374
+2329,American History X (1998),Crime|Drama,1998,129,4.2171,0.643,2.5,5.0,4.0172
+48516,"Departed, The (2006)",Crime|Drama|Thriller,2006,107,4.2523,0.6915,1.0,5.0,4.0132
+1193,One Flew Over the Cuckoo's Nest (1975),Drama,1975,133,4.203,0.7589,1.0,5.0,4.0114
+2028,Saving Private Ryan (1998),Action|Drama|War,1998,188,4.1463,0.8118,0.5,5.0,4.0109
