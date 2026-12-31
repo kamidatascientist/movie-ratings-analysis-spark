@@ -1,0 +1,47 @@
+== Single genres (results/genre_single.csv) ==
+      genre  n_ratings  n_movies  avg_rating
+      Drama      41928      4349      3.6562
+     Comedy      39053      3753      3.3847
+     Action      30635      1828      3.4480
+   Thriller      26452      1889      3.4937
+  Adventure      24161      1262      3.5086
+    Romance      18124      1591      3.5065
+     Sci-Fi      17243       980      3.4557
+      Crime      16681      1196      3.6583
+    Fantasy      11834       778      3.4910
+   Children       9208       664      3.4130
+    Mystery       7674       573      3.6325
+     Horror       7291       977      3.2582
+  Animation       6988       610      3.6299
+        War       4859       381      3.8083
+       IMAX       4145       158      3.6183
+    Musical       4138       333      3.5637
+    Western       1930       167      3.5839
+Documentary       1219       438      3.7978
+  Film-Noir        870        85      3.9201
+
+== Most common genre combinations ==
+                   genres  n_ratings  n_movies  avg_rating  n_genres_in_combo
+                   Comedy       7196       945      3.1979                  1
+                    Drama       6291      1050      3.6888                  1
+           Comedy|Romance       3967       362      3.3200                  2
+     Comedy|Drama|Romance       3000       275      3.5505                  3
+             Comedy|Drama       2851       435      3.5172                  2
+            Drama|Romance       2838       348      3.6619                  2
+  Action|Adventure|Sci-Fi       2361        66      3.5502                  3
+              Crime|Drama       2315       134      4.0000                  2
+    Action|Crime|Thriller       1554        66      3.4926                  3
+Action|Adventure|Thriller       1455        40      3.3656                  3
+
+== Best-rated combinations, min 200 ratings ==
+                        genres  n_ratings  n_movies  avg_rating  n_genres_in_combo
+      Comedy|Drama|Romance|War        421         5      4.1627                  4
+   Comedy|Crime|Drama|Thriller        563        10      4.1306                  4
+                   Crime|Drama       2315       134      4.0000                  2
+        Crime|Mystery|Thriller        494        14      3.9889                  3
+                     Drama|War       1044       114      3.9684                  2
+         Crime|Horror|Thriller        340        18      3.9338                  3
+              Action|Drama|War       1034        41      3.9309                  3
+Action|Adventure|Drama|Fantasy        204         6      3.9191                  4
+              Mystery|Thriller        598        31      3.9105                  2
+ Drama|Mystery|Sci-Fi|Thriller        269         8      3.8792                  4

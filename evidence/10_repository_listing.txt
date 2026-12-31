@@ -1,0 +1,51 @@
+$ ls results/ charts/ evidence/ src/ sql/ docs/ notebooks/
+
+results/:
+  data_quality_report.json
+  genre_combinations_best_rated_min200.csv
+  genre_combinations_most_common.csv
+  genre_combo_size.csv
+  genre_single.csv
+  low_count_movies_sensitivity.csv
+  low_count_users_sensitivity.csv
+  most_agreed_movies_min50.csv
+  most_disagreed_movies_min50.csv
+  most_rated_movies.csv
+  rating_distribution.csv
+  rating_trend_by_year.csv
+  ratings_by_hour_utc.csv
+  ratings_by_release_decade.csv
+  ratings_by_weekday_utc.csv
+  ratings_weekday_hour_utc.csv
+  summary.json
+  top3_per_first_genre_min30.csv
+  top_rated_movies_min50.csv
+  top_rated_naive_no_minimum.csv
+  user_group_summary.csv
+  user_groups.csv
+
+charts/:
+  01_top_rated_movies.png
+  02_genre_popularity.png
+  03_genre_combinations.png
+  04_rating_trend_by_year.png
+  05_rating_distribution.png
+  06_user_strictness_groups.png
+  07_low_count_distortion.png
+  08_most_disagreed_movies.png
+  09_weekday_hour_heatmap.png
+  10_ratings_by_release_decade.png
+
+src/:
+  analysis.py
+  charts.py
+  data_quality.py
+  streaming_simulation.py
+
+sql/:
+  bigquery_queries.sql
+
+docs/:
+  data_dictionary.md
+
+notebooks/:

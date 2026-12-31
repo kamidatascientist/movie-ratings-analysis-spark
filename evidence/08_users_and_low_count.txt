@@ -1,0 +1,41 @@
+== User groups: strictness x activity ==
+                strictness            activity  n_users  n_ratings  mean_of_user_avgs
+Balanced (3.0 < avg < 4.0) Light (<50 ratings)      130       4057             3.5843
+Balanced (3.0 < avg < 4.0)   Power user (150+)      128      55968             3.5540
+Balanced (3.0 < avg < 4.0)    Regular (50-149)      147      13102             3.5737
+     Generous (avg >= 4.0) Light (<50 ratings)       73       2379             4.2481
+     Generous (avg >= 4.0)   Power user (150+)       30       7751             4.1677
+     Generous (avg >= 4.0)    Regular (50-149)       50       4028             4.2202
+       Strict (avg <= 3.0) Light (<50 ratings)       22        588             2.6731
+       Strict (avg <= 3.0)   Power user (150+)       18      11875             2.6016
+       Strict (avg <= 3.0)    Regular (50-149)       12       1088             2.7430
+
+== Low-count movies sensitivity ==
+    count_bin  n_movies  mean_movie_avg  pct_movies_avg_exactly_5  pct_movies_avg_4_5_plus
+     1 rating      3446          3.2335                      8.39                    16.86
+  2-4 ratings      2628          3.1800                      0.27                     4.64
+  5-9 ratings      1381          3.2131                      0.00                     0.94
+10-19 ratings       972          3.3135                      0.00                     0.31
+20-49 ratings       847          3.4454                      0.00                     0.00
+  50+ ratings       450          3.6629                      0.00                     0.00
+
+== Low-count users sensitivity ==
+      count_bin  n_users  mean_user_avg  stddev_of_user_avgs
+  20-29 ratings      109         3.6200               0.5778
+  30-49 ratings      116         3.7957               0.4589
+  50-99 ratings      137         3.7140               0.4298
+100-199 ratings      114         3.6220               0.4588
+   200+ ratings      134         3.5395               0.4479
+
+== Naive top 10 with NO minimum (distortion demo) ==
+                                                                            title  n_ratings  avg_rating
+                                                            Enter the Void (2009)          2         5.0
+                                                              Belle époque (1992)          2         5.0
+Jonah Who Will Be 25 in the Year 2000 (Jonas qui aura 25 ans en l'an 2000) (1976)          2         5.0
+                                                              Lesson Faust (1994)          2         5.0
+                                                                  Lamerica (1994)          2         5.0
+                                             Heidi Fleiss: Hollywood Madam (1995)          2         5.0
+                                               Come and See (Idi i smotri) (1985)          2         5.0
+                 Moscow Does Not Believe in Tears (Moskva slezam ne verit) (1979)          1         5.0
+                                                           Goodbye Charlie (1964)          1         5.0
+                                                            Loving Vincent (2017)          1         5.0

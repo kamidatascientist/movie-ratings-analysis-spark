@@ -1,0 +1,49 @@
+== Most disagreed-about movies, min 50 ratings ==
+                                       title  n_ratings  avg_rating  stddev_rating  polarisation_pct
+             Blair Witch Project, The (1999)         64      2.7969         1.3736             51.56
+                         First Knight (1995)         54      3.0833         1.2986             48.15
+Austin Powers: The Spy Who Shagged Me (1999)        121      3.1983         1.2153             34.71
+                         Moulin Rouge (2001)         55      3.5909         1.1983             40.00
+                               Scream (1996)         70      3.2000         1.1960             34.28
+                        Mars Attacks! (1996)         86      3.0930         1.1795             39.53
+                       Cable Guy, The (1996)         54      2.8056         1.1753             46.30
+                 Nutty Professor, The (1996)         82      2.7317         1.1738             48.78
+                          Scary Movie (2000)         50      2.9200         1.1709             48.00
+                             Rushmore (1998)         56      3.5446         1.1571             44.64
+
+== Ratings by weekday (UTC) ==
+ weekday_num   weekday  n_ratings  avg_rating
+           1    Sunday      16209      3.5012
+           2    Monday      17583      3.4805
+           3   Tuesday      16411      3.5182
+           4 Wednesday      14014      3.4849
+           5  Thursday      10706      3.4971
+           6    Friday      14455      3.4946
+           7  Saturday      11458      3.5440
+
+== Ratings by hour (UTC) ==
+ hour_utc  n_ratings  avg_rating
+        0       4481      3.4627
+        1       4959      3.4577
+        2       5135      3.4551
+        3       4257      3.4989
+        4       3274      3.5084
+        5       2566      3.6697
+        6       2168      3.6128
+        7       3633      3.6086
+        8       3130      3.6596
+        9       2356      3.4378
+       10       2394      3.4799
+       11       2663      3.4814
+       12       2952      3.5181
+       13       3041      3.6156
+       14       3824      3.4805
+       15       4217      3.4756
+       16       5166      3.5588
+       17       6347      3.5559
+       18       5726      3.5433
+       19       6202      3.4288
+       20       6533      3.4075
+       21       6271      3.4613
+       22       5387      3.4150
+       23       4154      3.5058
