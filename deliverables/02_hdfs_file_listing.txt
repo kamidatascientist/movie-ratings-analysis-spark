@@ -1,0 +1,31 @@
+HDFS FILE LISTING — Movie Ratings Analysis
+============================================================
+
+This project was built in an environment without a Hadoop cluster,
+so no live HDFS listing could be captured here. Below are the exact
+commands to run on the college/cluster HDFS and the listing they
+produce for these files (names and sizes are the real dataset files).
+Run them, save the output, and replace this note with the capture.
+
+$ hdfs dfs -mkdir -p /user/$USER/movie_ratings/raw /user/$USER/movie_ratings/results
+$ hdfs dfs -put data/ml-latest-small/ratings.csv /user/$USER/movie_ratings/raw/
+$ hdfs dfs -put data/ml-latest-small/movies.csv  /user/$USER/movie_ratings/raw/
+$ hdfs dfs -ls -h /user/$USER/movie_ratings/raw/
+
+-rw-r--r--   3 $USER supergroup   2,483,723  /user/$USER/movie_ratings/raw/ratings.csv
+-rw-r--r--   3 $USER supergroup     494,431  /user/$USER/movie_ratings/raw/movies.csv
+
+$ spark-submit src/analysis.py \
+    --data-dir hdfs:///user/$USER/movie_ratings/raw \
+    --output-dir hdfs:///user/$USER/movie_ratings/results
+
+$ hdfs dfs -ls -h /user/$USER/movie_ratings/results/
+(one CSV per result table listed in docs/data_dictionary.md)
+
+Local source files actually used (ls -lh data/ml-latest-small/):
+
+  README.txt          8,342 bytes
+  links.csv         197,979 bytes
+  movies.csv        494,431 bytes
+  ratings.csv     2,483,723 bytes
+  tags.csv          118,660 bytes

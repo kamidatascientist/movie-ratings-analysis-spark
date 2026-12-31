@@ -1,0 +1,6 @@
+Git repository: https://github.com/malikkamranorakzai-coder/movie-ratings-analysis-spark
+Collaborator added: Faiza2k (https://github.com/Faiza2k)
+Teacher collaborator: to be added once their GitHub username is provided.
+Repository contains: notebooks/, src/ (analysis, data quality, streaming,
+charts), sql/bigquery_queries.sql, docs/data_dictionary.md, evidence/
+(original unedited captures), results/, charts/.

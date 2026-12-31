@@ -1,0 +1,3 @@
+Field visit notes: not applicable — no field visit was used in this project.
+The dataset is the public MovieLens ml-latest-small release from GroupLens,
+downloaded with scripts/download_data.py.
