@@ -80,6 +80,99 @@ spark-submit src/analysis.py \
 `sql/bigquery_queries.sql` answers the same questions in BigQuery SQL
 (replace `your-project.movie_ratings` with your project/dataset).
 
+## Charts
+
+### 1. Top-rated movies
+![Top-rated movies](charts/01_top_rated_movies.png)
+
+### 2. Genre popularity
+![Genre popularity](charts/02_genre_popularity.png)
+
+### 3. Genre combinations
+![Genre combinations](charts/03_genre_combinations.png)
+
+### 4. Rating trend by year
+![Rating trend by year](charts/04_rating_trend_by_year.png)
+
+### 5. Rating distribution
+![Rating distribution](charts/05_rating_distribution.png)
+
+### 6. User strictness groups
+![User strictness groups](charts/06_user_strictness_groups.png)
+
+### 7. Low-count distortion
+![Low-count distortion](charts/07_low_count_distortion.png)
+
+### 8. Most disagreed movies
+![Most disagreed movies](charts/08_most_disagreed_movies.png)
+
+### 9. Weekday / hour heatmap
+![Weekday hour heatmap](charts/09_weekday_hour_heatmap.png)
+
+### 10. Ratings by release decade
+![Ratings by release decade](charts/10_ratings_by_release_decade.png)
+
+## Evidence (original terminal captures)
+
+### 1. Dataset listing
+![Dataset listing](evidence/01_dataset_listing.png)
+
+### 2. Versions
+![Versions](evidence/02_versions.png)
+
+### 3. Data quality
+![Data quality](evidence/03_data_quality.png)
+
+### 4. Analysis run
+![Analysis run](evidence/04_analysis_run.png)
+
+### 5. Charts run
+![Charts run](evidence/05_charts_run.png)
+
+### 6. Streaming run
+![Streaming run](evidence/06_streaming_run.png)
+
+### 7. Genres and combinations
+![Genres and combinations](evidence/07_genres_and_combinations.png)
+
+### 8. Users and low count
+![Users and low count](evidence/08_users_and_low_count.png)
+
+### 9. Disagreement, weekday and hour
+![Disagreement weekday hour](evidence/09_disagreement_weekday_hour.png)
+
+### 10. Repository listing
+![Repository listing](evidence/10_repository_listing.png)
+
+## Architecture
+
+![Architecture drawing](deliverables/07_architecture_drawing.png)
+
+## Deliverables
+
+- [Submission checklist](deliverables/00_submission_checklist.md)
+- [Git repository link](deliverables/01_git_repository_link.txt)
+- [HDFS file listing](deliverables/02_hdfs_file_listing.txt)
+- [Screenshots of all steps (PDF)](deliverables/03_screenshots_all_steps.pdf)
+- [Screenshots of all steps (Word)](deliverables/03_screenshots_all_steps.docx)
+- [Field visit notes](deliverables/05_field_visit_notes.txt)
+- [Final project report (PDF)](deliverables/06_final_project_report.pdf)
+- [Final project report (Word)](deliverables/06_final_project_report.docx)
+- [Architecture drawing (PDF)](deliverables/07_architecture_drawing.pdf)
+- [Poster A3 print (PDF)](deliverables/08_poster_A3_print.pdf)
+- [Presentation slides (PDF)](deliverables/09_presentation_slides.pdf)
+- [Presentation slides (PowerPoint)](deliverables/09_presentation_slides.pptx)
+
+## Results tables
+
+All result tables are in [`results/`](results/) — including
+`top_rated_movies_min50.csv`, `genre_single.csv`,
+`genre_combinations_most_common.csv`, `rating_trend_by_year.csv`,
+`rating_distribution.csv`, `user_group_summary.csv`,
+`most_disagreed_movies_min50.csv`, `ratings_weekday_hour_utc.csv`,
+`ratings_by_release_decade.csv`, `summary.json` and
+`data_quality_report.json`.
+
 ## Data source and licence
 
 F. Maxwell Harper and Joseph A. Konstan. 2015. *The MovieLens Datasets:
