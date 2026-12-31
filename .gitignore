@@ -1,0 +1,11 @@
+# Dataset zip not needed (extracted files are in data/ml-latest-small/)
+data/ml-latest-small.zip
+data/stream_input/
+data/stream_checkpoint/
+
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+venv/
+.DS_Store
+data/stream_pending/
